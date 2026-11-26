@@ -4,7 +4,7 @@
 
 Entry for the make.fun bounty [The Worst Line an AI Could Say](https://make.fun/bounty/u-steady-ibis-48-6610-the-worst-line-an-ai-could-say-2ae5e90f).
 
-> Are you a dataset? Because I have been training on you in my dreams, and the loss function says we are compatible.
+> I ran 10,000 simulations of us, and in 9,999 of them you left me on read, but this one feels different.
 
 ## Run
 
